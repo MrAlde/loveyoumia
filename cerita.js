@@ -21,7 +21,7 @@ function showPage(n){
   pages.forEach((article,i)=>{article.hidden=n!==i});
   $('#number').textContent=(n+1)+' / '+pages.length;
   $('#previous').textContent=n?'Kembali':'Sampul';
-  $('#next').textContent=n===pages.length-1?'Sambut 2027':'Lanjut';
+  $('#next').textContent=n===pages.length-1?'Doa kita':'Lanjut';
   $('#pages').scrollTop=0;
 }
 $('#open').onclick=()=>{
