@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Untuk Mia, dari Aldi · 31 Desember 2026</title>
+  <meta name="description" content="Satu surat kecil buat kamu, sebelum 2026 selesai.">
+  <meta name="theme-color" content="#0b193e">
+  <link rel="preload" href="malam.png" as="image">
+  <link rel="stylesheet" href="malam.css">
+  <script src="cerita.js" defer></script>
+</head>
+<body>
+  <div class="view" aria-hidden="true"><div class="hills"></div></div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="heart" viewBox="0 0 60 60"><path d="M29 53C22 41 1 27 5 13C8 2 24 8 30 23C33 10 48 -2 54 8C63 21 41 39 29 53C24 41 12 33 8 23" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="star" viewBox="0 0 32 32"><path d="M16 0C18 13 19 14 32 16C19 18 18 19 16 32C14 19 13 18 0 16C13 14 14 13 16 0" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <span class="mark" aria-label="Aldi dan Mia">A<svg aria-hidden="true"><use href="#heart"/></svg>M</span>
+    <button id="music" type="button" aria-pressed="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="note"><path d="M8.5 17V6l12-3v11M8.5 9l12-3" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" fill="none"/><ellipse cx="5.5" cy="17.5" rx="3.7" ry="3" fill="currentColor" transform="rotate(-20 5.5 17.5)"/><ellipse cx="17.5" cy="14.5" rx="3.7" ry="3" fill="currentColor" transform="rotate(-20 17.5 14.5)"/></svg>
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span id="label">Putar musik</span>
+    </button>
+    <audio loop preload="none" src="berdua.mp3" id="piano"></audio>
+  </header>
+
+  <main>
+    <section id="cover" class="scene">
+      <div class="date"><svg aria-hidden="true"><use href="#star"/></svg>31 Desember 2026</div>
+      <h1>Untuk <em>Mia<svg class="flourish" viewBox="0 0 232 30" aria-hidden="true"><path d="M3 24Q95 -4 226 10Q149 7 89 23" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/></svg></em><svg class="love" aria-hidden="true"><use href="#heart"/></svg></h1>
+      <p>Sebelum tahun ini selesai, ada yang<br>mau aku bilang ke kamu.</p>
+      <button id="open" class="primary" type="button">
+        <svg viewBox="0 0 26 22" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linejoin="round"><rect x="1.3" y="2.8" width="23.4" height="16.4" rx="3"/><path d="M2 4.3l9.3 7a3 3 0 0 0 3.5 0l9.3-7"/><path d="M11 9c-1-3 2-3 2-1 1-2 4-1 2 1l-2 2Z" fill="currentColor"/></svg>
+        Buka suratku
+      </button>
+    </section>
+
+    <section id="ending" class="scene" hidden>
+      <div class="date"><svg aria-hidden="true"><use href="#star"/></svg>1 Januari 2027</div>
+      <h2 tabindex="-1">Selamat tahun<br>baru, <em>sayang.</em></h2>
+      <p>Tahun ini, tahun depannya lagi, dan seterusnya,<br class="wide"> aku masih mau sama kamu.</p>
+      <span class="sign">Aku sayang kamu, Mia. <svg aria-hidden="true"><use href="#heart"/></svg></span>
+      <div class="last-btns">
+        <button class="primary" type="button" id="fire"><svg aria-hidden="true"><use href="#star"/></svg>Kembang api lagi</button>
+        <button class="plain" id="repeat" type="button">Baca lagi</button>
+      </div>
+    </section>
+  </main>
+  <dialog id="letter" aria-label="Surat dari Aldi untuk Mia">
+    <div class="paper">
+      <div class="letter-head">
+        <span>Dari Aldi <svg aria-hidden="true"><use href="#heart"/></svg> untuk Mia</span>
+        <button id="close" type="button" aria-label="Tutup surat"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5 5l12 12M17 5 5 17" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"/></svg></button>
+      </div>
+      <div id="pages" aria-live="polite">
+        <article>
+          <h2>Sayang, inget nggak?</h2>
+          <p>Kita kenal dari 2019. Kalau waktu itu ada yang bilang, “Nanti kamu sama Mia, lho,” kayaknya aku bakal ketawa duluan wkwk.</p>
+          <p>Eh, tujuh tahun kemudian, aku malah duduk di sini, mikirin gimana caranya ngucapin selamat tahun baru ke kamu biar nggak cuma lewat chat.</p>
+          <p>Jadinya aku bikin ini deh.</p>
+        </article>
+        <article hidden>
+          <h2>Yang aku suka dari 2026</h2>
+          <p>Akhirnya bisa manggil kamu sayang.</p>
+          <p>Aku seneng punya kamu buat diajak cerita. Kadang ada hal kecil yang lucu, terus yang kepikiran duluan, “Nanti ceritain ke Mia, ah.”</p>
+          <p>Maaf ya kalau aku masih suka bikin kamu kesel. Aku pengen lebih sering dengerin kamu sampai selesai, apalagi kalau kita lagi beda pendapat.</p>
+        </article>
+        <article hidden>
+          <h2>Aku punya satu keinginan.</h2>
+          <p>Suatu hari nanti, pas orang-orang mulai hitung mundur, aku pengen kamu udah duduk di sebelah aku.</p>
+          <p>Jadi begitu jam dua belas, aku tinggal nengok ke kamu, ngucapin selamat tahun baru, terus peluk kamu lama banget. Biar kebayar semua kangennya selama kita jauh.</p>
+          <p>Sampai waktunya tiba, peluk dari sini dulu ya.</p>
+          <div class="sign">Aldi <svg aria-hidden="true"><use href="#heart"/></svg></div>
+        </article>
+      </div>
+      <div class="footer"><button class="plain" type="button" id="previous">Sampul</button><span id="number">1 / 3</span><button type="button" id="next">Lanjut</button></div>
+    </div>
+  </dialog>
+</body>
+</html>
