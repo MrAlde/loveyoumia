@@ -45,10 +45,9 @@ em{position:relative;color:var(--pink);font-weight:400}
 .scene p{font-size:clamp(1.1rem,1.44vw,1.75rem);line-height:1.65;margin:0 0 1.85em;color:#f7f4fb;letter-spacing:.006em;text-shadow:0 2px 10px #091332a1}
 .primary{background:linear-gradient(115deg,#ffe2c7,#ffb7ac);color:#301e30;font-size:1.05rem;font-weight:bold;border-radius:40px;gap:.79em;min-height:56px;padding:.95em 1.95em;box-shadow:0 5px 32px #ffad902d,0 2px 7px #06113133,inset 0 1px #fff8e7ab}
 .primary svg{width:1.35em;height:1.28em}
-@media(hover:hover){.primary:hover{transform:translateY(-3px);box-shadow:0 7px 33px #ff9e7985}#music:hover{background:#131f4cb0}#next:hover{background:#733852}.plain:hover{text-decoration:underline}#close:hover{background:#bd6a6317}}
+@media(hover:hover){.primary:hover{transform:translateY(-3px);box-shadow:0 7px 33px #ff9e7985}#music:hover{background:#131f4cb0}#finish:hover{background:#733852}.plain:hover{text-decoration:underline}#close:hover{background:#bd6a6317}}
 #ending{width:49vw;max-width:57rem}
 #ending h2{font-size:clamp(4.4rem,6.9vw,9rem);outline:none}
-#ending p{font-size:clamp(1.06rem,1.32vw,1.65rem);margin-bottom:.55em}
 .sign{font:2.14rem/1.25 Tangan,cursive;color:#ffceb9;display:inline-flex;align-items:center;gap:.24em}
 .sign svg{width:.78em;height:.78em;transform:rotate(9deg)}
 .last-btns{margin-top:2rem;display:flex;gap:1.3rem;align-items:center}
@@ -61,20 +60,19 @@ dialog[open]{animation:unfold .54s cubic-bezier(.18,.77,.35,1) both}
 @keyframes unfold{from{transform:perspective(900px) translateY(15%) rotateX(21deg) scale(.92);opacity:0}to{transform:none;opacity:1}}
 body:has(dialog[open]){overflow:hidden}
 .paper{position:relative;display:flex;flex-direction:column;background:radial-gradient(at top left,#fffdf8,transparent 78%),linear-gradient(152deg,#fff6e9 65%,#f9e5d5);border-radius:6px;max-height:89vh;max-height:89dvh;padding:0 clamp(1.35rem,4.8vw,3.4rem);box-shadow:inset 0 0 0 7px #fff5e750,inset 0 0 0 8px #b777572b}
-.letter-head,.footer{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #81383431;flex:none;padding:1.15rem 0 .9rem}
+.letter-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #81383431;flex:none;padding:1.15rem 0 .9rem}
 .letter-head span{display:flex;align-items:center;gap:.45em;color:#8e534d;font:1.58rem/1.1 Tangan,cursive}
 .letter-head svg{width:.88em;height:.88em}
 #close{border-radius:50%;width:44px;margin-right:-10px}
 #close svg{width:22px;height:22px}
-#pages{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:clamp(1rem,3.3vh,2.45rem) 0}
+#surat{min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:clamp(1rem,3.3vh,2.45rem) .4rem;outline-offset:-2px}
 article{animation:appear .43s both;font-size:clamp(1rem,1.32vw,1.15rem);line-height:1.65}
 article h2{font-size:clamp(2rem,3.25vw,2.8rem);font-style:italic;margin:0 0 .42em;color:#78374a;line-height:1.08}
 article p{margin:.8em 0 0}
-article .sign{margin-top:.37em;color:#933f4b;transform:rotate(-6deg)}
-.footer{padding:1rem 0 1.5rem;position:relative;border-bottom:none;border-top:1px solid #81383431}
-.footer .plain{color:#754454;margin-left:-.3em}
-#number{color:#755451;font-size:.93rem;position:absolute;left:47%;transform:translateX(-50%)}
-#next{background:#52233c;color:#fff6e6;border-radius:40px;min-width:100px;padding:10px 21px;font-size:1rem}
+article .closing{color:#78374a;font:italic 1.42em/1.2 Senja,Georgia,serif}
+article .sign{margin-top:.5em;color:#933f4b;transform:rotate(-6deg)}
+.footer{display:flex;justify-content:center;padding:1.25rem 0 .5rem;margin-top:1.45rem;border-top:1px solid #81383431}
+#finish{background:#52233c;color:#fff6e6;border-radius:40px;min-width:100px;padding:10px 21px;font-size:1rem}
 @media (min-aspect-ratio: 2/1){.hills{background-position:62% 35%}h1{font-size:min(9vw,18vh)}#ending h2{font-size:min(6vw,14vh)}}
 @media (max-aspect-ratio: 6/5) and (min-aspect-ratio: 9/10){
   main{padding-left:6vw}h1{font-size:9.3vw}.scene p{font-size:1.12rem}.hills{background-position:65% 50%}
@@ -99,8 +97,6 @@ article .sign{margin-top:.37em;color:#933f4b;transform:rotate(-6deg)}
   body.final main{padding-top:calc(11svh + env(safe-area-inset-top))}
   body.final .hills{height:53%}
   #ending h2{font-size:clamp(2.65rem,min(13.7vw,7.1svh),4.75rem);margin:.2em 0 .25em;line-height:.95}
-  #ending .sign{font-size:clamp(1.5rem,3.7svh,2rem)}
-  #ending p{font-size:1rem;width:94%;max-width:24rem;margin:0 auto .4em}
   .last-btns{justify-content:center;gap:12px;margin-top:1.1em}
   .last-btns .primary{font-size:.92rem}
   .wide{display:none}
@@ -108,23 +104,22 @@ article .sign{margin-top:.37em;color:#933f4b;transform:rotate(-6deg)}
 @media(max-width:590px){
   .paper{padding:0 22px;max-height:90dvh}
   .letter-head{padding:12px 0 7px}
-  #pages{padding:20px 0}
+  #surat{padding:20px .25rem}
   article{line-height:1.54}
-  .footer{padding:10px 0 16px}.footer .plain,#next{font-size:.94rem}
-  #next{padding:8px 13px;min-width:82px}#number{left:43%}
+  .footer{padding:1.15rem 0 .35rem}
+  #finish{font-size:1rem}
 }
 @media(max-height:730px) and (orientation:portrait){
   main,body.final main{padding-top:75px}
   .hills{height:55%}body.final .hills{height:46%}
   header{padding-top:12px}#ending h2{font-size:2.55rem}
-  .last-btns{margin-top:.6rem}#ending p{line-height:1.32}
-  #ending .sign{font-size:1.35rem}
+  .last-btns{margin-top:.6rem}
 }
 @media(max-height:570px) and (orientation:landscape){
   main{padding:72px 0 40px 7vw}header{padding-top:12px}.mark{font-size:1.65rem}
-  h1{font-size:9vw}.scene p,#ending p{font-size:1rem;margin-bottom:.7em;line-height:1.3}
+  h1{font-size:9vw}.scene p{font-size:1rem;margin-bottom:.7em;line-height:1.3}
   .primary{min-height:44px;padding:.65em 1.1em;font-size:.96rem}
   #ending h2{font-size:5.3vw}.sign{font-size:1.42rem}.wide{display:none}.last-btns{margin-top:.6rem}
-  .letter-head,.footer{padding:6px 0}#pages{padding:14px 0}
+  .letter-head{padding:6px 0}#surat{padding:14px 0}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}

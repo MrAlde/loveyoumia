@@ -14,26 +14,16 @@ music.addEventListener('click',async()=>{
   try{await audio.play()}catch(e){musicState();label.textContent='Coba putar lagi'}
 });
 
-const modal=$('#letter'), pages=[...document.querySelectorAll('article')];
-let page=0;
-function showPage(n){
-  page=n;
-  pages.forEach((article,i)=>{article.hidden=n!==i});
-  $('#number').textContent=(n+1)+' / '+pages.length;
-  $('#previous').textContent=n?'Kembali':'Sampul';
-  $('#next').textContent=n===pages.length-1?'Doa kita':'Lanjut';
-  $('#pages').scrollTop=0;
-}
+const modal=$('#letter');
+const surat=$('#surat');
 $('#open').onclick=()=>{
-  showPage(0);
   modal.showModal();
-  $('#next').focus({preventScroll:true});
+  surat.scrollTop=0;
+  surat.focus({preventScroll:true});
 };
-$('#previous').onclick=()=>page?showPage(page-1):modal.close();
 $('#close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal)modal.close()};
-$('#next').onclick=()=>{
-  if(page<pages.length-1){showPage(page+1);return;}
+$('#finish').onclick=()=>{
   modal.close();
   document.body.classList.add('final');
   $('#cover').hidden=true;

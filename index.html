@@ -7,8 +7,8 @@
   <meta name="description" content="Satu surat kecil buat kamu, sebelum 2026 selesai.">
   <meta name="theme-color" content="#0b193e">
   <link rel="preload" href="malam.png" as="image">
-  <link rel="stylesheet" href="malam.css?v=2">
-  <script src="cerita.js?v=3" defer></script>
+  <link rel="stylesheet" href="malam.css?v=4">
+  <script src="cerita.js?v=4" defer></script>
 </head>
 <body>
   <div class="view" aria-hidden="true"><div class="hills"></div></div>
@@ -47,10 +47,7 @@
     </section>
 
     <section id="ending" class="scene" hidden>
-      <div class="date"><svg aria-hidden="true"><use href="#star"/></svg>Doaku buat kita</div>
-      <h2 tabindex="-1">Di tahun yang<br><em>akan datang…</em></h2>
-      <p>Semoga kalau kamu bilang, “Aku kangen,”<br class="wide"> aku tinggal geser sedikit dan meluk kamu.</p>
-      <span class="sign">Aku sayang kamu, Mia. <svg aria-hidden="true"><use href="#heart"/></svg></span>
+      <h2 tabindex="-1">Aku sayang<br>kamu, <em>Mia.</em></h2>
       <div class="last-btns">
         <button class="primary" type="button" id="fire"><svg aria-hidden="true"><use href="#star"/></svg>Kembang api lagi</button>
         <button class="plain" id="repeat" type="button">Baca lagi</button>
@@ -63,28 +60,19 @@
         <span>Dari Aldi <svg aria-hidden="true"><use href="#heart"/></svg> untuk Mia</span>
         <button id="close" type="button" aria-label="Tutup surat"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5 5l12 12M17 5 5 17" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"/></svg></button>
       </div>
-      <div id="pages" aria-live="polite">
-        <article>
-          <h2>Ternyata kamu, ya.</h2>
-          <p>Kalau bisa balik sebentar ke tahun 2019, pas kita baru kenal, aku pengen bisikin sesuatu ke diriku yang dulu.</p>
-          <p>“Mia yang baru kamu kenal itu, tujuh tahun lagi bakal jadi orang pertama yang kamu cari, bahkan cuma buat cerita hal sepele.”</p>
-          <p>Dulu mana aku nyangka bakal sesayang ini sama kamu. Seneng banget rasanya, Mia. Di tahun 2026 ini akhirnya aku bisa manggil kamu sayang.</p>
-        </article>
-        <article hidden>
-          <h2>Kalau aku bilang kangen…</h2>
-          <p>Kadang pas kita teleponan, ceritanya udah habis, tapi aku masih belum pengen nutup telepon.</p>
-          <p>Di saat kayak gitu aku suka ngebayangin, enak kali ya kalau kita bisa diem berdua aja. Kamu nyender di bahu aku, terus aku mainin jari-jari kamu.</p>
-          <p>Makasih ya, Mia, udah mau jalanin ini sama aku. Aku tahu ada hari-hari di mana kamu juga capek dan pengen aku ada di sana.</p>
-        </article>
-        <article hidden>
-          <h2>Tentang gambar tadi…</h2>
-          <p>Aku suka ngebayangin suatu hari nanti kita duduk berdua persis kayak di gambar itu. Kamu asyik lihat kembang api, aku malah sibuk ngeliatin kamu.</p>
-          <p>Kalau kamu tanya, “Kok malah lihat aku?” aku mau jawab sambil meluk kamu, “Soalnya dulu, pas kita masih jauh, aku sering banget berdoa biar bisa duduk di sebelah kamu kayak gini.”</p>
-          <p>Dan kalau Tuhan izinkan, semoga waktu itu aku udah bisa manggil kamu istriku.</p>
-          <div class="sign">Aldi <svg aria-hidden="true"><use href="#heart"/></svg></div>
-        </article>
-      </div>
-      <div class="footer"><button class="plain" type="button" id="previous">Sampul</button><span id="number">1 / 3</span><button type="button" id="next">Lanjut</button></div>
+      <article id="surat" tabindex="0" aria-label="Isi surat">
+        <h2>Sayang,</h2>
+        <p>Kalau ada yang tanya apa yang paling bikin aku bahagia di tahun 2026, aku pasti jawab, “Akhirnya aku sama Mia.”</p>
+        <p>Lucu ya, kita udah saling kenal dari tahun 2019. Tujuh tahun kemudian, akhirnya aku bisa bilang, “Ini Mia, pacar aku.” Padahal cuma empat kata, tapi sambil nulisnya aja aku senyum sendiri.</p>
+        <p>Aku suka banget denger suara kamu di ujung telepon. Apalagi kalau aku berhasil bikin kamu ketawa. Kadang aku pengen kamu bisa lihat muka aku waktu itu, biar kamu tahu sebahagia apa aku di sini.</p>
+        <p>Aku sering bilang aku sayang kamu. Tapi kayaknya aku jarang bilang betapa bahagianya aku bisa jadi orang yang kamu sayang juga.</p>
+        <p>Makasih ya, Mia, udah milih aku. Aku harap kamu juga sebahagia itu punya aku.</p>
+        <p>Di tahun yang akan datang, aku pengen kita punya lebih banyak waktu berdua. Aku pengen lihat langsung senyum kamu waktu aku bilang aku sayang kamu.</p>
+        <p>Dan kalau nanti Tuhan izinkan kita menikah, aku mau bacain surat ini lagi ke kamu. Pas sampai di kalimat pertama, aku mau berhenti sebentar, lihat kamu, terus bilang…</p>
+        <p class="closing">“Dulu aku sebahagia itu bisa jadi pacar kamu. Bayangin sekarang, Mia. Aku udah jadi suami kamu.”</p>
+        <div class="sign">Aldi <svg aria-hidden="true"><use href="#heart"/></svg></div>
+        <div class="footer"><button type="button" id="finish">Lihat kembang api</button></div>
+      </article>
     </div>
   </dialog>
 </body>
